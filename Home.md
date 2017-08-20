@@ -1,7 +1,5 @@
-Installation
+⚙️  [Installation | Configuration](https://github.com/jsdecena/laracom/wiki/Installation)
 
-Configuration
+ 💯 [Admin pages screenshots](https://github.com/jsdecena/laracom/wiki/admin)
 
-Admin pages
-
-Front pages
+❤️  [Front pages screenshots](https://github.com/jsdecena/laracom/wiki/front)
