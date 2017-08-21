@@ -66,11 +66,11 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 - If you run your app with `php artisan serve` connect to your installed db connection
 
+## Other settings
+
 - Admin / Customer login credentials:
 
   - Check your database's `employees` and `customers` tables. Grab the `email` and password should be `secret`. 
-
-## Other settings
 
 - By default, Paypal is the default payment gateway. You must set the environment variable in you `.env` with your either `sandbox` or `production` credentials.
 
