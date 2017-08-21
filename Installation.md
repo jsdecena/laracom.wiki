@@ -62,7 +62,13 @@ Just make sure you have `Code` folder in your home directory. If you have other 
   - `DB_USERNAME=homestead`
   - `DB_PASSWORD=secret`
 
+- Run migration and seed default data with `php artisan migrate --seed`
+
 - If you run your app with `php artisan serve` connect to your installed db connection
+
+- Admin / Customer login credentials:
+
+-- Check your database `employees` and `customers` table. Grab the email and password should be `secret`. 
 
 ## Other settings
 
