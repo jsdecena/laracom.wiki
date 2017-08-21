@@ -68,7 +68,7 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 - Admin / Customer login credentials:
 
--- Check your database `employees` and `customers` table. Grab the email and password should be `secret`. 
+  - Check your database's `employees` and `customers` tables. Grab the `email` and password should be `secret`. 
 
 ## Other settings
 
