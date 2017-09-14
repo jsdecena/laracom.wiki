@@ -10,6 +10,7 @@
   - Quantity
   - Price
   - Status
+- Search your products
 
 # Categories
 ![Manage Categories](https://www.dropbox.com/s/fmyoym8wxv935w6/admin-categories.png?raw=1)
@@ -27,6 +28,7 @@
   - Email
   - Password
 - Create customer address
+- Search customer
 
 # Orders
 ![Manage Order](https://www.dropbox.com/s/z3b1l1p2p5uoir8/admin-order-list.png?raw=1)
@@ -36,6 +38,7 @@
 - Create invoice
 - Send email to customer about their order
 - Send email notification to the admin
+- Search orders
 
 # Couriers
 ![Manage Couriers](https://www.dropbox.com/s/x2dcs342gpnr1f7/admin-courier-edit.png?raw=1)
