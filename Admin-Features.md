@@ -64,3 +64,7 @@
 ![Manage Provinces](https://www.dropbox.com/s/rb76wcv7ugpi4cg/admin-provinces.png?raw=1)
 ![Manage Cities](https://www.dropbox.com/s/c34r8c3m30r7q53/admin-cities.png?raw=1)
 - Pre-populated countries, cities and provinces for Philippines
+
+## Responsive Admin Template
+![Dashboard](https://www.dropbox.com/s/5yfjf81ebdqtn3p/admin-responsive-closed.png?raw=1)
+![Dashboard Open](https://www.dropbox.com/s/7s1ig1lj82tqet1/admin-responsive-open.png?raw=1)
