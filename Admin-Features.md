@@ -66,5 +66,4 @@
 - Pre-populated countries, cities and provinces for Philippines
 
 ## Responsive Admin Template
-![Dashboard](https://www.dropbox.com/s/5yfjf81ebdqtn3p/admin-responsive-closed.png?raw=1)
-![Dashboard Open](https://www.dropbox.com/s/7s1ig1lj82tqet1/admin-responsive-open.png?raw=1)
+![Dashboard](https://www.dropbox.com/s/5yfjf81ebdqtn3p/admin-responsive-closed.png?raw=1) ![Dashboard Open](https://www.dropbox.com/s/7s1ig1lj82tqet1/admin-responsive-open.png?raw=1)
