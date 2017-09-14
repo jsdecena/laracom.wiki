@@ -23,6 +23,7 @@
 
 # Customers
 ![Manage Customers](https://www.dropbox.com/s/d22gl6vea79ghw3/admin-customers.png?raw=1)
+
 - Manage your customer
   - Name
   - Email
