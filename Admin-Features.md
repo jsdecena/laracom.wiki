@@ -1,0 +1,58 @@
+# Products
+
+![Manage products](https://camo.githubusercontent.com/bfe7a64e7dd9693a3d22f8a26069c3d248c5db71/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6a7034626d657438736b74346b736b2f61646d696e2d70726f647563742d6c6973742e706e673f7261773d31)
+
+- Manage your products
+  - SKU
+  - Name
+  - Description
+  - Cover image
+  - Quantity
+  - Price
+  - Status
+
+# Categories
+![Manage Categories](https://www.dropbox.com/s/fmyoym8wxv935w6/admin-categories.png?raw=1)
+- Manage your categories
+  - Name
+  - Description
+  - Cover image
+  - Status
+- Set parent child categories
+
+# Customers
+![Manage Customers](https://www.dropbox.com/s/d22gl6vea79ghw3/admin-customers.png?raw=1)
+- Manage your customer
+  - Name
+  - Email
+  - Password
+- Create customer address
+
+# Orders
+![Manage Order](https://www.dropbox.com/s/z3b1l1p2p5uoir8/admin-order-list.png?raw=1)
+![Manage Order Details](https://www.dropbox.com/s/tu7kz9cvakxl01e/admin-order-details.png?raw=1)
+- Create the order
+- Show order details
+- Create invoice
+
+# Couriers
+![Manage Couriers](https://www.dropbox.com/s/x2dcs342gpnr1f7/admin-courier-edit.png?raw=1)
+- Manage your courier
+  - Name
+  - Description
+  - URL link
+  - Free delivery
+  - Status
+
+# Employees
+![Manage Employees](https://www.dropbox.com/s/1kovibghz124853/admin-employees.png?raw=1)
+- Manage your employees
+  - Email
+  - Password
+  - Name
+
+# Countries
+![Manage Countries](https://www.dropbox.com/s/oz1gg2fscl9rlzt/admin-countries.png?raw=1)
+![Manage Provinces](https://www.dropbox.com/s/rb76wcv7ugpi4cg/admin-provinces.png?raw=1)
+![Manage Cities](https://www.dropbox.com/s/c34r8c3m30r7q53/admin-cities.png?raw=1)
+- Pre-populated countries, cities and provinces for Philippines
