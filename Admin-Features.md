@@ -34,6 +34,8 @@
 - Create the order
 - Show order details
 - Create invoice
+- Send email to customer about their order
+- Send email notification to the admin
 
 # Couriers
 ![Manage Couriers](https://www.dropbox.com/s/x2dcs342gpnr1f7/admin-courier-edit.png?raw=1)
