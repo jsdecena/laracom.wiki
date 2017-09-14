@@ -30,6 +30,9 @@
 - Create customer address
 - Search customer
 
+# Customer Address
+![Manage Customer Address](https://www.dropbox.com/s/50m6756mmigg0ss/admin-customer-address.png?raw=1)
+
 # Orders
 ![Manage Order](https://www.dropbox.com/s/z3b1l1p2p5uoir8/admin-order-list.png?raw=1)
 ![Manage Order Details](https://www.dropbox.com/s/tu7kz9cvakxl01e/admin-order-details.png?raw=1)
