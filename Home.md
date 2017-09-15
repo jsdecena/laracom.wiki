@@ -2,4 +2,4 @@
 
 [Admin Features](https://github.com/jsdecena/laracom/wiki/Admin-Features)
 
-[Frontend Features](https://github.com/jsdecena/laracom/wiki/frontend-screenshots)
+[Frontend Features](https://github.com/jsdecena/laracom/wiki/Frontend-Features)
