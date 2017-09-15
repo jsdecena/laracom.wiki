@@ -10,7 +10,7 @@
 
 ![category-products](https://www.dropbox.com/s/injod2kvnxnik8d/category-products.png?raw=1)
 
-![category-quickview](https://www.dropbox.com/s/2wkpctlh8yv471q/category-quick-view.png?raw=1)
+![category-quickview](https://www.dropbox.com/s/jvk493z1r4qhm1j/front-quick-view.png?raw=1)
 
 ![customer-cart](https://www.dropbox.com/s/ekv6vadjs7mn7ll/customer-cart.png?raw=1)
 
