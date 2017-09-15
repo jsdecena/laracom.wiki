@@ -74,11 +74,15 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 - By default, Paypal is the default payment gateway. You must set the environment variable in you `.env` with your either `sandbox` or `production` credentials.
 
-- Paypal credentials looks like this:
+- Paypal credentials looks like this in the `.env`:
   - `PP_ACCOUNT_ID=xxxxx-facilitator@email.com`
   - `PP_CLIENT_ID=xxxxx`
   - `PP_CLIENT_SECRET=xxxxxx`
   - `PP_URL=https://api.sandbox.paypal.com`
   - `PP_MODE=sandbox`
+
+- Mailchimp Newsletter settings should be set in `.env`
+  - `MAILCHIMP_API_KEY=`
+  - `MAILCHIMP_LIST_ID=`
 
 # That should be it! 🎉  If any thing else for clarification, you can email ✉️  or message me. 😄 
