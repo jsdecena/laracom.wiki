@@ -1,5 +1,9 @@
 ![homepage](https://www.dropbox.com/s/mgzoryo6dxm2dfx/home.png?raw=1)
 
+![Product detail](https://www.dropbox.com/s/z4hd69e1gffndwa/front-product-detail.png?raw=1)
+
+![Product detail zoom](https://www.dropbox.com/s/xo7mqgu07g0m4to/front-product-detail-zoom.png?raw=1)
+
 ![customer-login](https://www.dropbox.com/s/1tlzl4yjrhylpot/customer-login.png?raw=1)
 
 ![customer-register](https://www.dropbox.com/s/ohcdanh739vozgt/customer-register.png?raw=1)
