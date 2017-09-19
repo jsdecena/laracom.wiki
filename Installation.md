@@ -1,4 +1,4 @@
-# Suggested Local Development
+# Suggested Installation
 
 ## What you need
 
