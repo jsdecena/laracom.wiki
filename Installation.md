@@ -84,11 +84,12 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 - Mailchimp Newsletter settings should be set in `.env`
   - `MAILCHIMP_API_KEY=`
   - `MAILCHIMP_LIST_ID=`
+
 - Set your mail service in the `.env`
-  - MAIL_DRIVER=smtp
-  - MAIL_HOST=smtp.mailtrap.io
-  - MAIL_PORT=2525
-  - MAIL_USERNAME=
-  - MAIL_PASSWORD=
+  - `MAIL_DRIVER=smtp`
+  - `MAIL_HOST=smtp.mailtrap.io`
+  - `MAIL_PORT=2525`
+  - `MAIL_USERNAME=`
+  - `MAIL_PASSWORD=`
 
 # That should be it! 🎉  If any thing else for clarification, you can email ✉️  or message me. 😄 
