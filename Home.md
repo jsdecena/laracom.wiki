@@ -1,4 +1,4 @@
-[-- View live site --](http://shop.jsdecena.me)
+[-- View demo site --](http://shop.jsdecena.me)
 
 [Installation | Configuration](https://github.com/jsdecena/laracom/wiki/Installation)
 
