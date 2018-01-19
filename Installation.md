@@ -8,7 +8,7 @@
 
 - [Composer](https://getcomposer.org/download/)
 
-** Notes: Turn on VT-x in your machine: **
+** Notes: Turn on VT-x on your machine: **
 
 - [Windows](http://www.howtogeek.com/213795/how-to-enable-intel-vt-x-in-your-computers-bios-or-uefi-firmware/)
 
@@ -16,11 +16,11 @@
 
 ### Installation Globally
 
-- Open you terminal and run `vagrant box add laravel/homestead`
+- Open your terminal and run `vagrant box add laravel/homestead`
 
 - Type `cd ~ && git clone https://github.com/laravel/homestead.git Homestead`
 
-- Go to `~/Homestead` and run `bash init.sh` for unix/linux and `init.bat` for windows
+- Go to `~/Homestead` and run `bash init.sh` for Unix/Linux and `init.bat` for windows
 
 - Create the project with `cd ~ && composer create-project jsdecena/laracom`
 
@@ -81,15 +81,18 @@ Just make sure you have `Code` folder in your home directory. If you have other 
   - `PP_URL=https://api.sandbox.paypal.com`
   - `PP_MODE=sandbox`
 
-- Mailchimp Newsletter settings should be set in `.env`
+- MailChimp Newsletter settings should be set in `.env`
   - `MAILCHIMP_API_KEY=`
   - `MAILCHIMP_LIST_ID=`
 
-- Set your mail service in the `.env`
+- Set your mail server in the `.env`
   - `MAIL_DRIVER=smtp`
   - `MAIL_HOST=smtp.mailtrap.io`
   - `MAIL_PORT=2525`
   - `MAIL_USERNAME=`
   - `MAIL_PASSWORD=`
 
-# That should be it! 🎉  If any thing else for clarification, you can email ✉️  or message me. 😄 
+### Production installation
+- There are many ways to install it on your server. If you need help, you can message me for my service. Thanks!
+
+# That should be it! 🎉  If anything else for clarification, you can email ✉️  or message me. 😄 
