@@ -1,4 +1,4 @@
-# Suggested Installation
+# Suggested local Installation
 
 ## What you need
 
