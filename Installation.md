@@ -92,6 +92,11 @@ Just make sure you have `Code` folder in your home directory. If you have other 
   - `MAIL_USERNAME=`
   - `MAIL_PASSWORD=`
 
+- Set your shop default config
+  - `SHIPPING_COST=0`
+  - `TAX_RATE=10`
+  - `DEFAULT_CURRENCY=USD`
+
 ### Production installation
 - There are many ways to install it on your server. If you need help, you can message me for my service. Thanks!
 
