@@ -1,3 +1,7 @@
+# Production installation
+
+- Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and create a droplet with LEMP stack
+
 # Suggested local Installation
 
 ## What you need
