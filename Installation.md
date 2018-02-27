@@ -46,12 +46,6 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 - Wait until the provisioning is finished then you can go to [http://192.168.10.10](http://192.168.10.10)
 
-- Go HOMESTEAD directory via the terminal: `cd ~/Homestead` the run `vagrant ssh`
-
-- Once inside vagrant, cd to your project folder: `cd ~/Homestead/Code/<project folder>` and do `php artisan migrate --seed`
-
-- Symlink the `storage` folder to public. Run `php artisan storage:link`. **This is important to display the uploaded images**
-
 > **OPTIONAL** You can also set the IP and name to `/etc/hosts` like this `192.168.10.10 homestead.app` so you can go to [http://homestead.app](http://homestead.app)
 
 ### Native PHP server
@@ -60,11 +54,14 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 ## How to configure your e-commerce
 
-- Go to the project folder and run `composer install`
+- Go HOMESTEAD directory via the terminal: `cd ~/Homestead` the run `vagrant ssh`
 
-- Issue a command on the terminal `cp .env.example .env`
+- Once inside vagrant, cd to your project folder: `cd ~/Homestead/Code/<project folder>` and do `composer install`
+
+- Copy **.env.example**  `cp .env.example .env`
 
 - If you are on `homestead`, default details DB connections are: 
+
   - `DB_CONNECTION=mysql`
   - `DB_HOST=192.168.10.10`
   - `DB_PORT=3306`
@@ -73,6 +70,9 @@ Just make sure you have `Code` folder in your home directory. If you have other 
   - `DB_PASSWORD=secret`
 
 - Run migration and seed default data with `php artisan migrate --seed`
+
+- Symlink the `storage` folder to public. Run `php artisan storage:link`. **This is important to display the uploaded images**
+
 
 - If you run your app with `php artisan serve` connect to your installed db connection
 
