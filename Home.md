@@ -1,4 +1,4 @@
-[Demo](http://shop.laracom.net)
+[Demo](https://shop.laracom.net)
 
 [Installation](https://github.com/jsdecena/laracom/wiki/Installation)
 
