@@ -2,6 +2,10 @@
 
 - Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and create a droplet with LEMP stack
 
+# Admin / Customer login credentials:
+
+  - Check your database's `employees` and `customers` tables. Grab the `email` value and password should is **`secret`**. 
+
 # Suggested local Installation
 
 ## What you need
@@ -78,18 +82,12 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 ## Other settings
 
-- Admin / Customer login credentials:
-
-  - Check your database's `employees` and `customers` tables. Grab the `email` and password should be `secret`. 
-
-- By default, Paypal is the default payment gateway. You must set the environment variable in you `.env` with your either `sandbox` or `production` credentials.
-
-- Paypal credentials looks like this in the `.env`:
-  - `PP_ACCOUNT_ID=xxxxx-facilitator@email.com`
-  - `PP_CLIENT_ID=xxxxx`
-  - `PP_CLIENT_SECRET=xxxxxx`
-  - `PP_URL=https://api.sandbox.paypal.com`
-  - `PP_MODE=sandbox`
+- By default, Paypal (Express Checkout) is the default payment gateway. You must configure the credentials in the payment methods admin:
+  - Account ID = `xxxxx-facilitator@email.com`
+  - Client ID = `xxxx`
+  - Client Secret = `xxxx`
+  - Payment URL = `https://api.sandbox.paypal.com`
+  - Mode = `sandbox` or `live`
 
 - MailChimp Newsletter settings should be set in `.env`
   - `MAILCHIMP_API_KEY=`
