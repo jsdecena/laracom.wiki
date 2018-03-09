@@ -1,12 +1,13 @@
-# Production installation
+# Suggested Production installation
 
-- Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and create a droplet with LEMP stack
+- Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and create a droplet with LEMP stack or 
+- Amazon's [AWS Free Tier](https://aws.amazon.com/free)
 
 # Admin / Customer login credentials:
 
   - Check your database's `employees` and `customers` tables. Grab the `email` value and password should is **`secret`**. 
 
-# Suggested local Installation
+# Suggested Local Development Environment
 
 ## What you need
 
