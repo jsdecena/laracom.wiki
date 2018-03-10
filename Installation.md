@@ -1,7 +1,6 @@
 # Suggested Production installation
 
-- Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and get $10 discount! Create a droplet with LEMP stack or 
-- Amazon's [AWS Free Tier](https://aws.amazon.com/free)
+- Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and get $10 discount! Create a droplet with LEMP stack config
 
 # Admin / Customer login credentials:
 
