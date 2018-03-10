@@ -110,3 +110,5 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 - There are many ways to install it on your server. If you need help, you can message me for my service. Thanks!
 
 # That should be it! 🎉  If anything else for clarification, you can email ✉️  or message me. 😄 
+
+### If you find this app useful, with a kind heart, consider a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KAKJ8ZTEC6YY6&lc=US&item_name=jsdecena%2flaracom&no_note=0&cn=Add%20special%20instructions%20to%20the%20seller%3a&no_shipping=1&rm=1&return=https%3a%2f%2flaracom%2enet%2f&cancel_return=https%3a%2f%2flaracom%2enet%2f&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted) or by me a [coffee](https://ko-fi.com/G2G0ADEK)
