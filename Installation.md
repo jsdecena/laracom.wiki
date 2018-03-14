@@ -10,11 +10,7 @@
 
 ## What you need
 
-- [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-
-- [Vagrant](https://www.vagrantup.com/downloads.html)
-
-- [Composer](https://getcomposer.org/download/)
+- [VirtualBox](https://www.virtualbox.org/wiki/Downloads), [Vagrant](https://www.vagrantup.com/downloads.html), [Composer](https://getcomposer.org/download/)
 
 ** Notes: Turn on VT-x on your machine: **
 
@@ -22,7 +18,13 @@
 
 - [Linux](http://askubuntu.com/questions/256792/how-do-i-enable-hardware-virtualization-technology-vt-x-for-use-in-virtualbox)
 
-### Installation Globally
+# BUILD AND COMPILE ASSETS
+
+- Run: `npm install`
+
+- Then: `npm run dev` and wait for it to compile (currently, only admin assets are being compiled)
+
+# Installation Globally
 
 - Open your terminal and run `vagrant box add laravel/homestead`
 
@@ -52,7 +54,7 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 
 > **OPTIONAL** You can also set the IP and name to `/etc/hosts` like this `192.168.10.10 homestead.app` so you can go to [http://homestead.app](http://homestead.app)
 
-### Native PHP server
+# Native PHP server
 
 - You just need to run `php artisan serve` and it will open a browser for you
 
@@ -76,7 +78,6 @@ Just make sure you have `Code` folder in your home directory. If you have other 
 - Run migration and seed default data with `php artisan migrate --seed`
 
 - Symlink the `storage` folder to public. Run `php artisan storage:link`. **This is important to display the uploaded images**
-
 
 - If you run your app with `php artisan serve` connect to your installed db connection
 
