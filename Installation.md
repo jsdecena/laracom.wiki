@@ -13,7 +13,7 @@
 
 ## What you need
 
-- [VirtualBox](https://www.virtualbox.org/wiki/Downloads), [Vagrant](https://www.vagrantup.com/downloads.html), [Composer](https://getcomposer.org/download/)
+- [VirtualBox](https://www.virtualbox.org/wiki/Downloads), [Vagrant](https://www.vagrantup.com/downloads.html), [Composer](https://getcomposer.org/download/), [NVM](https://github.com/creationix/nvm)
 
 ** Notes: Turn on VT-x on your machine: **
 
@@ -22,6 +22,8 @@
 - [Linux](http://askubuntu.com/questions/256792/how-do-i-enable-hardware-virtualization-technology-vt-x-for-use-in-virtualbox)
 
 # BUILD AND COMPILE ASSETS
+
+- If you haven't install node, [install it now](https://github.com/creationix/nvm#install-script)
 
 - Run: `npm install`
 
