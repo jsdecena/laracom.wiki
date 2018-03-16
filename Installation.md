@@ -6,6 +6,9 @@
 
   - Check your database's `employees` and `customers` tables. Grab the `email` value and password should is **`secret`**. 
 
+# Breaking changes
+  - [Version 1.3.1](breaking-changes)
+
 # Suggested Local Development Environment
 
 ## What you need
