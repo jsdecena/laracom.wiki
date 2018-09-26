@@ -2,9 +2,13 @@
 
 - Sign-up with [DigitalOcean](https://m.do.co/c/bce94237de96) and get $10 discount! Create a droplet with LEMP stack config
 
-# Admin / Customer login credentials:
+# Admin dashboard login credentials:
 
-  - Check your database's `employees` and `customers` tables. Grab the `email` value and password should is **`secret`**. 
+- !!! Email and Passwords !!!
+
+  - john@doe.com / secret (role:superadmin)
+  - admin@doe.com / secret (role:admin)
+  - clerk@doe.com / secret (role:user)
 
 # Breaking changes
   - [Notes](breaking-changes)
